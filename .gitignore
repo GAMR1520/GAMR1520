@@ -1,3 +1,6 @@
 drafts
-_site__pycache__/
+_site
+__pycache__/
 *.pyc
+.bundle/
+vendor/

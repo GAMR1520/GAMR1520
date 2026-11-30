@@ -33,7 +33,16 @@
     referrerpolicy="no-referrer"
 ></script>
 <script>hljs.highlightAll();</script>
-<script src="https://unpkg.com/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<script src="https://unpkg.com/mermaid@12.4.0/dist/mermaid.min.js"></script>
+<script>
+    // Mermaid 12 defaults to the ELK layout, which mixes up diagrams when a page has
+    // several that share node names (e.g. the reference counting slides), so use dagre.
+    // Its 120px minimum node width also made diagrams wide and scaled-down on slides.
+    mermaid.initialize({
+        layout: 'dagre',
+        flowchart: { minNodeWidth: 60, nodeSpacing: 30, rankSpacing: 40 }
+    });
+</script>
 </head>
 
 

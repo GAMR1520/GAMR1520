@@ -304,6 +304,13 @@ blockquote {
     padding: 0.1em 0.5ch;
 }
 
+.auto-grid.memory {
+    max-width: 45ch;
+    margin-inline: auto;
+    font-family: monospace;
+    text-align: center;
+}
+
 /* generic sections */
 
 .auto-grid > section {

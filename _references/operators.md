@@ -74,6 +74,8 @@ The following table lists the most common operators.
     </tbody>
 </table>
 
+> See the documentation on [binary arithmetic operations](https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations).
+
 All of these can be used with integers and floats.
 If both of the operands are integers, then the output is usually an integer (except for division, which outputs a float), otherwise it's usually a float.
 
@@ -143,6 +145,8 @@ In the above case, the result is `False`, since `10` is not greater than `10`.
     </tbody>
 </table>
 
+> See the documentation on [comparisons](https://docs.python.org/3/library/stdtypes.html#comparisons).
+
 Their application to integers and floats is obvious.
 
 <figure>
@@ -159,7 +163,7 @@ When used with strings, the comparison is lexicographic (character by character,
 
 >Lowercase values are considered greater than uppercase values.
 >This is because the Unicode code points for the uppercase letters are before the lowercase letters.
->We can see this by using the built-in function `ord()` which will return the Unicode code point for any one-character string.
+>We can see this by using the built-in function [`ord()`](https://docs.python.org/3/library/functions.html#ord) which will return the Unicode code point for any one-character string.
 >```python
 >ord('A')    # 65
 >ord('B')    # 66
@@ -198,7 +202,7 @@ Though it is not advisable to do this unless you understand precisely how it wor
 
 This relies on the fact that all data types have a *truth value*.
 That is, all values can be evaluated as a Boolean.
-We can see this by using the built-in function `bool()` to *cast* a value to a boolean value.
+We can see this by using the built-in function [`bool()`](https://docs.python.org/3/library/functions.html#bool) to *cast* a value to a boolean value.
 
 ```python
 bool(1)         # True

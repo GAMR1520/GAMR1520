@@ -222,7 +222,7 @@ But let's not celebrate yet.
 
 One final tweak.
 We need to occasionally insert a `4` instead of a `2`.
-We can do this by using the `choice` function from the `random` module.
+We can do this by using the [`choice`](https://docs.python.org/3/library/random.html#random.choice) function from the `random` module.
 
 Update the `import` statement at the top of the file.
 

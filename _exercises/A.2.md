@@ -92,7 +92,7 @@ def stack_left(row):
 ```
 > Again, the tests should still pass.
 
-In the above code, we are passing the input list `row` into the built-in `sorted` function with a custom `key` argument.
+In the above code, we are passing the input list `row` into the built-in [`sorted`](https://docs.python.org/3/library/functions.html#sorted) function with a custom `key` argument.
 The `key` argument is set to a function that returns `True` if the element is `None` and `False` otherwise.
 So the `sorted` function will push all values that return `True` to the end (since `True` or 1 is greater than `False` or 0).
 This keeps our code shorter and simpler and so this is my current preferred approach.

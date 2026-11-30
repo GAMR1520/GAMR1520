@@ -34,3 +34,14 @@ gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw, :mswin]
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
 gem "webrick", "~> 1.7"
+
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+gem "logger"
+gem "erb"
+gem "ostruct"
+gem "observer"
+gem "mutex_m"
+gem "drb"
+gem "racc"

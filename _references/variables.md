@@ -16,7 +16,7 @@ Python automatically does this with any data our programme cannot access.
 Variables allow us to access and manipulate values in memory across multiple python expressions.
 We can capture meaningful values in memory and use them in our programme by assigning them to variables.
 
-We use the `=` operator for assignment.
+We use the `=` operator for [assignment](https://docs.python.org/3/reference/simple_stmts.html#assignment-statements).
 Try the following.
 
 ```python
@@ -39,7 +39,7 @@ The expression `a` evaluates to `1`.
 
 >You may notice that IDLE generates no output for the assignment operation.
 >This is because assignment is a *statement*, not an expression, so there is no value to display.
->IDLE also outputs nothing when an expression evaluates to the special value `None`.
+>IDLE also outputs nothing when an expression evaluates to the special value [`None`](https://docs.python.org/3/library/constants.html#None).
 >You can confirm this by entering the `None` literal value into IDLE.
 >```python
 >None
@@ -148,7 +148,7 @@ a = a * 2
 
 The right-hand side is evaluated first and then the result is assigned to the variable on the left-hand side.
 
-For convenience, python also includes augmented assignment statements which combine an operation with assignment.
+For convenience, python also includes [augmented assignment](https://docs.python.org/3/reference/simple_stmts.html#augmented-assignment-statements) statements which combine an operation with assignment.
 
 ```python
 a += 1

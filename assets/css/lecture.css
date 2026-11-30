@@ -103,6 +103,18 @@ section.slide figure img {
 section.slide figure.short img {
     max-height: 35vh;
 }
+section.slide figure .row {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    align-items: flex-start;
+}
+section.slide figure .row img {
+    flex: 1 1 0;
+    min-width: 0;
+    max-height: 50vh;
+    object-fit: contain;
+}
 section.slide figure.results {
     margin: 0;
     display: grid;

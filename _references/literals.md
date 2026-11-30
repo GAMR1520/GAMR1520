@@ -6,6 +6,8 @@ lang: python
 
 *Literals* are constant values of built-in types.
 This may sound complicated, but they are just values, expressed directly in code.
+
+> See the python documentation on [literals](https://docs.python.org/3/reference/lexical_analysis.html#literals), including the boolean values [`True`](https://docs.python.org/3/library/constants.html#True) and `False`.
 For example, an integer value included directly in your code is known as an *integer literal*.
 
 Type a number into IDLE.

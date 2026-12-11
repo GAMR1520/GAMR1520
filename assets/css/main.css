@@ -265,10 +265,11 @@ th, td {
 	padding: 5px 10px;
 }
 td {
-    background-color: hsla(0, 50%, 80%);
+    background-color: hsla(0, 70%, 90%);
+    color: black;
 }
 th {
-    background-color: hsla(0, 50%, 60%);
+    background-color: hsla(0, 70%, 60%);
     color: white;
 }
 tr.highlight {

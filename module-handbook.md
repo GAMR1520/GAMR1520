@@ -29,7 +29,7 @@ The lab exercises will help to develop the procedural knowledge you will need to
 > Perhaps more importantly, the lab exercises will also help you to develop the perspective of a programmer and allow you to participate in the process of coding with your colleagues in the laboratory setting.
 
 Every Tuesday we will begin with a lecture covering the key material and linking out to further information.
-This will be followed by five hours of practical sessions in which you will work through the prepared lab exercises. 
+This will be followed by two 2-hour lab sessions in which you will work through the prepared lab exercises. 
 On Thursday we have another lecture consolidating and expanding on the material and two 2-hour lab sessions in which we will set coding challenges to test your developing skills.
 
 ## Staff
